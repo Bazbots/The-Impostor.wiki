@@ -1,0 +1,1 @@
+All Content in this Repo Except User Ideas Belongs to Bazbots
